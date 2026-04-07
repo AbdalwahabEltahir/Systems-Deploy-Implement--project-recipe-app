@@ -3,7 +3,7 @@ import os
 import json
 
 def generate_recipes(ingredients: list, pantry: list) -> list:
-    genai.configure(api_key=os.environ.get("GEMINI_API_KEY"))
+    genai.configure(api_key=os.environ.get("AIzaSyBVVSyOYqJXHN7-jzjC2CJgvkXpdZRGxJA"))
     model = genai.GenerativeModel("gemini-2.5-flash")
 
     prompt = f"""
